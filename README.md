@@ -56,7 +56,7 @@ Swapping a main with an alternative keeps both rules intact. See `generateWeek()
 ### Run locally
 
 ```bash
-git clone https://github.com/<your-username>/naija-meals.git
+git clone https://github.com/akhinh/naija-meals.git
 cd naija-meals
 flutter pub get
 flutter run
@@ -117,7 +117,7 @@ The generator tests run the menu rules across 50 random seeds: no repeated main 
 - [x] Split code into layers (models, services, state, screens, widgets)
 - [x] Bundled photos with placeholders for missing ones
 - [x] Unit tests for the menu generator
-- [ ] Photos for every dish
+- [x] Photos for every dish
 - [x] Widget tests for the main screens
 - [ ] "Cooked" tracking to avoid recently made dishes
 - [ ] Filters by region or tribe (Yoruba, Igbo, Hausa, and others)
@@ -134,7 +134,6 @@ List each photo you add here, for example:
 
 | Dish | Photographer | Source |
 |---|---|---|
-| Jollof Rice and Chicken | Name | [Link](https://example.com) |
 | akara and Pap | Tochukwu Ekeh | [link](https://www.pexels.com/photo/delicious-fried-pastries-with-custard-dish-37324437/) |
 | moi moi and pap | pinterest | [Link](https://www.pinterest.com/pin/1085649053904950384/) |
 | yam and egg sauce | golden recipe pinterest | [Link](https://www.pinterest.com/pin/911416043364011474/) |
