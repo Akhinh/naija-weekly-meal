@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#1F4D36"/>
+  
+  <!-- steam -->
+  <g fill="none" stroke="#F6F3EA" stroke-width="13" stroke-linecap="round" opacity="0.92">
+    <path d="M206 172 C188 150 224 138 206 112"/>
+    <path d="M256 162 C238 138 274 124 256 96"/>
+    <path d="M306 172 C288 150 324 138 306 112"/>
+  </g>
+  <!-- food mound (jollof-style rice) -->
+  <path d="M150 272 C150 214 202 190 256 190 C310 190 362 214 362 272 Z" fill="#D9701F"/>
+  <g fill="#F2A65A" opacity="0.85">
+    <circle cx="204" cy="236" r="7"/><circle cx="238" cy="216" r="6"/><circle cx="278" cy="226" r="7"/>
+    <circle cx="316" cy="246" r="6"/><circle cx="188" cy="258" r="5"/><circle cx="262" cy="252" r="5"/>
+  </g>
+  <!-- leaf garnish -->
+  <path d="M300 200 C318 170 350 168 362 176 C356 206 330 222 300 200 Z" fill="#7FB88F"/>
+  <path d="M306 202 C322 190 338 184 354 178" stroke="#1F4D36" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- bowl -->
+  <rect x="124" y="266" width="264" height="22" rx="11" fill="#F6F3EA"/>
+  <path d="M136 288 H376 C376 350 324 394 256 394 C188 394 136 350 136 288 Z" fill="#F6F3EA"/>
+  <path d="M170 300 H342 C336 336 302 366 256 366 C210 366 176 336 170 300 Z" fill="#E3ECE2"/>
+  <rect x="212" y="392" width="88" height="14" rx="7" fill="#F6F3EA"/>
+
+</svg>
