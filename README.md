@@ -1,5 +1,7 @@
 # Naija Meals
 
+Try it on Android: download the APK from the https://github.com/Akhinh/naija-weekly-meal/releases
+
 A Flutter app that takes the daily stress out of deciding what to cook. It generates a fresh weekly menu of Nigerian meals, with two alternatives for every dish, so you never have to wonder what's for dinner.
 
 Add screenshots here once you have them:
