@@ -146,6 +146,25 @@ List each photo you add here, for example:
 | nigerian pancake | awan pinterest | [Link](https://www.pinterest.com/pin/548242954661624431/) |
 | boli and groundnut | sela pinterest | [Link](https://www.pinterest.com/pin/412501647096398496/) |
 | ogi, akara, fried plantain and eggs | blue collection pinterest | [Link](https://www.pinterest.com/pin/872009546622617790/) |
+| Sweet Potato and Egg  | simple meal pinterest | [Link](https://www.pinterest.com/pin/1061442205935365452/) |
+| Masa | Emilyna Cullen pinterest | [Link](https://www.pinterest.com/pin/109704940917404406/) |
+| Jollof Rice and Chicken | chichi's kitchen pinterest | [Link](https://www.pinterest.com/pin/1145040274142731409/) |
+| Fried Rice and Plantain | Eden king pinterest | [Link](https://www.pinterest.com/pin/1086986060080850693/) |
+| Egusi Soup and Pounded Yam  | golden kitchen pinterest | [Link](https://www.pinterest.com/pin/911416043367433685/) |
+| Efo Riro and Eba | naija home food pinterest | [Link](https://www.pinterest.com/pin/1079667710682265918/) |
+| Okra Soup and Amala | pinterest | [Link](https://www.pinterest.com/pin/1128996200373155802/) |
+| Ogbono Soup and Fufu | youngjoyce pinterest | [Link](https://www.pinterest.com/pin/886224032935875626/) |
+| Banga Soup and Starch | jayomas ete pinterest | [Link](https://www.pinterest.com/pin/1048705463223707446/) |
+| Ofada Rice and Sauce | didinmaa pinterest | [Link](https://www.pinterest.com/pin/744008800975414037/) |
+| White Rice and Stew | taiwo pinterest | [Link](https://www.pinterest.com/pin/489344315753919546/) |
+| Afang Soup and Semo  | pinterest | [Link](https://www.pinterest.com/pin/656329345712660413/) |
+| Oha Soup and Pounded Yam | kennyscakes pinterest | [Link](https://www.pinterest.com/pin/1108589264529949492/) |
+| Native Jollof Rice | isioma pinterest | [Link](https://www.pinterest.com/pin/998321442414777329/) |
+| Masa | Emilyna Cullen pinterest | [Link](https://www.pinterest.com/pin/109704940917404406/) |
+| Masa | Emilyna Cullen pinterest | [Link](https://www.pinterest.com/pin/109704940917404406/) |
+| Masa | Emilyna Cullen pinterest | [Link](https://www.pinterest.com/pin/109704940917404406/) |
+| Masa | Emilyna Cullen pinterest | [Link](https://www.pinterest.com/pin/109704940917404406/) |
+| Masa | Emilyna Cullen pinterest | [Link](https://www.pinterest.com/pin/109704940917404406/) |
 
 
 ## Author
