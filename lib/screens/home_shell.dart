@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../state/app_state.dart';
 import 'favourites_page.dart';
 import 'saved_page.dart';
+import 'shopping_page.dart';
 import 'week_page.dart';
 
 class HomeShell extends StatefulWidget {
@@ -23,6 +24,7 @@ class _HomeShellState extends State<HomeShell> {
         index: tab,
         children: [
           WeekPage(state: s),
+          ShoppingPage(state: s),
           FavouritesPage(state: s),
           SavedPage(state: s),
         ],
@@ -32,6 +34,7 @@ class _HomeShellState extends State<HomeShell> {
         onDestinationSelected: (i) => setState(() => tab = i),
         destinations: const [
           NavigationDestination(icon: Icon(Icons.calendar_month_outlined), selectedIcon: Icon(Icons.calendar_month), label: 'Week'),
+          NavigationDestination(icon: Icon(Icons.shopping_basket_outlined), selectedIcon: Icon(Icons.shopping_basket), label: 'Shopping'),
           NavigationDestination(icon: Icon(Icons.favorite_border), selectedIcon: Icon(Icons.favorite), label: 'Favourites'),
           NavigationDestination(icon: Icon(Icons.bookmark_border), selectedIcon: Icon(Icons.bookmark), label: 'Saved'),
         ],

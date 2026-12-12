@@ -160,11 +160,18 @@ List each photo you add here, for example:
 | Afang Soup and Semo  | pinterest | [Link](https://www.pinterest.com/pin/656329345712660413/) |
 | Oha Soup and Pounded Yam | kennyscakes pinterest | [Link](https://www.pinterest.com/pin/1108589264529949492/) |
 | Native Jollof Rice | isioma pinterest | [Link](https://www.pinterest.com/pin/998321442414777329/) |
-| Masa | Emilyna Cullen pinterest | [Link](https://www.pinterest.com/pin/109704940917404406/) |
-| Masa | Emilyna Cullen pinterest | [Link](https://www.pinterest.com/pin/109704940917404406/) |
-| Masa | Emilyna Cullen pinterest | [Link](https://www.pinterest.com/pin/109704940917404406/) |
-| Masa | Emilyna Cullen pinterest | [Link](https://www.pinterest.com/pin/109704940917404406/) |
-| Masa | Emilyna Cullen pinterest | [Link](https://www.pinterest.com/pin/109704940917404406/) |
+| Ewedu, Gbegiri and Amala | tasty_growth pinterest | [Link](https://www.pinterest.com/pin/1039346420271260582/) |
+| Vegetable Soup and Eba | chef kay pinterest | [Link](https://www.pinterest.com/pin/736197870376372112/) |
+| Egusi Soup and Semovita | golden kitchen pinterest | [Link](https://www.pinterest.com/pin/911416043366180200/) |
+| Catfish Pepper Soup  | naija kitchen dairy pinterest | [Link](https://www.pinterest.com/pin/1123507438329935952/) |
+| Yam Porridge | deborah pinterest | [Link](https://www.pinterest.com/pin/828662400222060818/) |
+| Ofe Onugbu and Fufu | mo's pinterest | [Link](https://www.pinterest.com/pin/1056727500086565602/) |
+| Ewa Agoyin and Bread | ike pinterest | [Link](https://www.pinterest.com/pin/347621664988263019/) |
+| Miyan Kuka and Tuwo Shinkafa | the travel pinterest | [Link](https://www.pinterest.com/pin/613052568018712002/) |
+| Edikang Ikong and Garri | pdanderson pinterest | [Link](https://www.pinterest.com/pin/844354630175147099/) |
+| Okro Soup and Semo | guru pinterest | [Link](https://www.pinterest.com/pin/884816658067167164/) |
+| Nkwobi | gbenga pinterest | [Link](https://www.pinterest.com/pin/1007610116625606784/) |
+| Pounded Yam and Efo Elegusi | my diaspora kitchen pinterest | [Link](https://www.pinterest.com/pin/532550724686226253/) |
 
 
 ## Author

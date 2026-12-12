@@ -13,10 +13,12 @@ class AppState extends ChangeNotifier {
   late DateTime weekStart;
   Set<String> favourites = {};
   List<SavedPlan> plans = [];
+  Set<String> shoppingChecked = {};
 
   Future<void> load() async {
     _prefs = await SharedPreferences.getInstance();
     favourites = (_prefs.getStringList('favs') ?? []).toSet();
+    shoppingChecked = (_prefs.getStringList('shopChecked') ?? []).toSet();
     try {
       plans = (_prefs.getStringList('plans') ?? []).map((s) => SavedPlan.fromJson(jsonDecode(s))).toList();
     } catch (_) {
@@ -31,6 +33,8 @@ class AppState extends ChangeNotifier {
       } catch (_) {}
     }
     week = generateWeek(); // a new week has started: fresh suggestions
+    shoppingChecked = {};
+    _prefs.remove('shopChecked');
     _saveWeek();
   }
 
@@ -43,6 +47,7 @@ class AppState extends ChangeNotifier {
 
   void newWeek() {
     week = generateWeek();
+    _resetShopping();
     _saveWeek();
     notifyListeners();
   }
@@ -70,6 +75,7 @@ class AppState extends ChangeNotifier {
 
   void usePlan(SavedPlan p) {
     week = cloneWeek(p.week);
+    _resetShopping();
     _saveWeek();
     notifyListeners();
   }
@@ -77,6 +83,22 @@ class AppState extends ChangeNotifier {
   void deletePlan(SavedPlan p) {
     plans.remove(p);
     _savePlans();
+    notifyListeners();
+  }
+
+  void _resetShopping() {
+    shoppingChecked = {};
+    _prefs.remove('shopChecked');
+  }
+
+  void toggleShopping(String key) {
+    shoppingChecked.contains(key) ? shoppingChecked.remove(key) : shoppingChecked.add(key);
+    _prefs.setStringList('shopChecked', shoppingChecked.toList());
+    notifyListeners();
+  }
+
+  void clearShopping() {
+    _resetShopping();
     notifyListeners();
   }
 }

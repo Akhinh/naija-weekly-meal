@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../state/app_state.dart';
 import '../theme/app_theme.dart';
 import '../widgets/empty_state.dart';
+import '../widgets/dish_detail_sheet.dart';
 import '../widgets/food_image.dart';
 import '../widgets/heart_button.dart';
 import '../widgets/screen_header.dart';
@@ -58,7 +59,9 @@ class _FavouriteTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
+    return GestureDetector(
+      onTap: () => showDishDetail(context, state, food),
+      child: Container(
       clipBehavior: Clip.antiAlias,
       decoration: cardDecoration(),
       child: Column(
@@ -84,6 +87,6 @@ class _FavouriteTile extends StatelessWidget {
           ),
         ],
       ),
-    );
+    ));
   }
 }
